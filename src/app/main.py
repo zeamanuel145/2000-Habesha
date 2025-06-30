@@ -14,6 +14,8 @@ from src.app.config import settings
 import google.generativeai as genai
 from src.app.config import settings
 
+import utils.transport
+import utils.session
 genai.configure(api_key=settings.GEMINI_API_KEY)
 
 
